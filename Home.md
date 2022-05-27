@@ -1,11 +1,12 @@
 Benvenuto nella wiki di 
 # SpeedyChat 💬
 
-Il progetto è composto da 4 sezioni principali, che rappresentano elementi essenziali per la realizzazione di un App in un contesto Android:
+Il progetto è composto da 5 sezioni principali,  alcune delle quali rappresentano elementi essenziali per la realizzazione di un App in un contesto Android:
 1. AndroidManifest
 2. Activities
 3. Layouts
 4. File Gradle
+5. Firebase Database
 
 ## AndroidManifest
 [vai a "AndroidManifest" nella repository](https://github.com/BernigaChristian/SpeedyChat/blob/master/app/src/main/AndroidManifest.xml)
@@ -30,7 +31,14 @@ Per l'implementazione delle Activities possono essere usati diversi linguaggi di
 
 In SpeedyChat ho realizzato 6 Activities diverse, di cui lascio il loro la loro Task:
 
-* SplashActivity
-* SplashActivity
-* SplashActivity
-* SplashActivity
+* **SplashActivity** : schermata di caricamento dell'App (la Launcher Activity che ho citato prima)
+* **SignInActivity** : schermata di Log In (per chi dispone già di un account registrato)
+* **SignUpActivity** : schermata di creazione di un nuovo account
+* **MainActivity** : schermata delle chat recenti (ancora non funzionante)
+* **ChatActivity** : schermata effettiva in cui si può chattare
+
+***
+Design delle Activities:
+![ff](https://user-images.githubusercontent.com/91618180/170713956-12e8e4dc-9375-4db8-b669-48a5868bb8c5.png)
+
+
