@@ -27,3 +27,14 @@ Le Activities in Android, come suggerisce il nome stesso, rappresentano delle "a
 Ogni Activity, durante il funzionamento dell'applicazione, passa attraverso diversi stati (il più iconico è il passaggio da "Activity Launched" a "Activity Running" in seguito all'invocazione del metodo onCreate()) che costituiscono il suo _life cycle_.
 
 Per l'implementazione delle Activities possono essere usati diversi linguaggi di programmazione, ma solitamente si predilige Kotlin o Java (Kotline, come Java, consente l' OOP ed ha come punti forti il fatto di essere il linguaggio ufficiale Android e la maggiore semplicità nell'imparare la sintassi del linguaggio).
+
+
+
+
+
+
+
+
+AUTHOR: Berniga Christian
+SOFTWARE USED: Android Studio, FireBase, Photoshop, Illustrator
+LANGUAGES: Java, XML
