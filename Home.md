@@ -1,7 +1,9 @@
 Benvenuto nella wiki di
 ![sign_in_logo2 copia](https://user-images.githubusercontent.com/91618180/170785279-808b8ad5-edf3-438a-bccf-d5556cff0c51.png)
-## Breve presentazione sui fondamentali dell'AppDevelopment e concept SpeedyChat
+## Concept di SpeedyChat e breve presentazione sui fondamentali dell'AppDevelopment 
 
+
+SpeedyChat è un'applicazione che implementa un servizio di messaggistica remota: a livello pratico e di funzionamento è un "ibrido" tra alcune delle App/Social di casa Meta:  WhatsApp, Instagram e Facebook; infatti, SpeedyChat permette una comunicazione simile a quella offerta da WhatsApp (ovviamente molto più basic), ma senza basarsi su un numero di telefono/rubrica. E' quindi a tutti gli effetti un'App di messaggistica che assume però le sembianze di un social (Instagram/Facebook) in quanto è possibile messaggiare con qualsiasi utente, purchè disponga di un account registrato.
 
 Il progetto è composto da 5 elementi principali,  alcuni dei quali risultano essenziali per la realizzazione di un App in un contesto Android:
 1. AndroidManifest
