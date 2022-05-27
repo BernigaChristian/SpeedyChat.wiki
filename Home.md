@@ -73,6 +73,7 @@ Per esempio nel progetto SpeedyChat nei file Gradle sono stati inseriti le segue
 
 ## Funzionamento dell'app
 
-![funz](https://user-images.githubusercontent.com/91618180/170722201-89ce49fc-9bf0-4f3e-bedc-ca30fd5ba4c4.png)
+
+![funz](https://user-images.githubusercontent.com/91618180/170760008-1528bafb-0620-4803-91a6-72c8e43ee40f.png)
 
 
