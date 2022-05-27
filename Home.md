@@ -1,6 +1,5 @@
 Benvenuto nella wiki di
 ![sign_in_logo2 copia](https://user-images.githubusercontent.com/91618180/170785279-808b8ad5-edf3-438a-bccf-d5556cff0c51.png)
-
 ## Breve presentazione sui fondamentali dell'AppDevelopment e concept SpeedyChat
 
 
