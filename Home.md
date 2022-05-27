@@ -1,7 +1,7 @@
 Benvenuto nella wiki di 
 # SpeedyChat 💬
 
-Il progetto è composto da 5 sezioni principali,  alcune delle quali rappresentano elementi essenziali per la realizzazione di un App in un contesto Android:
+Il progetto è composto da 5 elementi principali,  alcuni dei quali risultano essenziali per la realizzazione di un App in un contesto Android:
 1. AndroidManifest
 2. Activities
 3. Layouts
@@ -23,7 +23,8 @@ Non da ultimo, vengono riportati anche i permessi di cui l'App ha bisogno per po
 
 **Linguaggio utilizzato: Java**
 
-Le Activities in Android, come suggerisce il nome stesso, rappresentano delle "attività"; a livello pratico si può trovare una relazione 1:1 tra singola Activity e una Finestra dell'applicazione; infatti, se strutturata in maniera corretta e ragionata, **ogni Activity dovrebbe avere un singolo compito** (un po' come le funzioni per linguaggi come Java, C, C++ ...).
+Le Activities in Android, come suggerisce il nome stesso, rappresentano delle "attività"; a livello pratico si può trovare una relazione 1:1 tra singola Activity e una Finestra dell'applicazione
+> Se strutturata in maniera corretta e ragionata, **ogni Activity dovrebbe avere un singolo compito** (un po' come le funzioni per linguaggi come Java, C, C++ ...).
 
 Ogni Activity, durante il funzionamento dell'applicazione, passa attraverso diversi stati (il più iconico è il passaggio da "Activity Launched" a "Activity Running" in seguito all'invocazione del metodo onCreate()) che costituiscono il suo _life cycle_.
 
@@ -38,7 +39,18 @@ In SpeedyChat ho realizzato 6 Activities diverse, di cui lascio il loro la loro 
 * **ChatActivity** : schermata effettiva in cui si può chattare
 
 ***
-Design delle Activities:
+UI Design delle Activities:
 ![ff](https://user-images.githubusercontent.com/91618180/170713956-12e8e4dc-9375-4db8-b669-48a5868bb8c5.png)
 
+## Layouts
 
+[vai a "Layouts" nella repository](https://github.com/BernigaChristian/SpeedyChat/tree/master/app/src/main/res/layout)
+
+**Linguaggio utilizzato: XML**
+
+I Layouts sono strettamente legati al concetto di Activity appena spiegato, e hanno lo scopo di creare la UI (User Interface), ossia l'interfaccia grafica, quindi sostanzialmente rappresenta quell'elemento con cui l'utente si troverà a dover interagire. Di conseguenza un _tip_ da ricordare è:
+> Più la UI è semplice, pulita e intuitiva, più la UX sarà piacevole
+
+Il linguaggio usato per la realizzazione dei Layouts è principalmente XML, ossia un linguaggio di MarkUp, che ha molte caratteristiche simili a HTML (come ad esempio l'entità TAG e gli attributi), grazie alla quale possono essere inseriti _widgets_ oppure _LayoutManagers_ per creare un'applicazione gradevole esteticamente.
+
+Inoltre, al giorno d'oggi, grazie allo sviluppo degli IDE e di software di terze parti, è possibile rendere il processo di creazione della UI molto più semplice: per esempio esistono webApplication come Figma che permettono di realizzare il design della app trascinando elementi grafici, per poi esportare il progetto convertito in XML; oppure lo stesso AndroidStudio (IDE che ho usato per lo sviluppo dell'App) ha questo tool, che però ho preferito non utilizzare perchè mi incuriosiva capire, a livello di codice, la struttura della UI e il funzionamento di widget e layoutManager.
