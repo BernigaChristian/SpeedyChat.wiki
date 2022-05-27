@@ -60,7 +60,7 @@ Inoltre, al giorno d'oggi, grazie allo sviluppo degli IDE e di software di terze
 
 ## File Gradle
 
-I file Gradle, che non sono stati riportati nella repository in quanto vengono usati solo in fase di compilazione, sono per certi versi simili al Manifest (_**N.B Ciò non significa che hanno lo stesso compito o contenuto**_); costituiscono un tool per l'automazione della compilazione del codice sorgente sfruttando la JVM (Java Virtual Machine).
+I file Gradle, che non sono stati riportati nella repository, vengono usati solo in fase di compilazione e sono per certi versi simili al Manifest (_**N.B ciò non significa che hanno lo stesso compito o contenuto**_); costituiscono un tool per l'automazione della compilazione del codice sorgente sfruttando la JVM (Java Virtual Machine).
 
 In un progetto Android i file Gradle sono 2 distinti, i quali contengono una serie di informazioni legate alla configurazione dell'applicazione, come per esempio i servizi implementati nel progetto, le dipendenze, l'SDK per la compilazione ecc.
 Per esempio nel progetto SpeedyChat nei file Gradle sono stati inseriti le seguenti dipendenze/servizi:
