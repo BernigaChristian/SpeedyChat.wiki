@@ -66,3 +66,9 @@ Per esempio nel progetto SpeedyChat nei file Gradle sono stati inseriti le segue
 * tool per ottimizzare le dimensione di testi e elementi grafici in base al device
 
 ## Firebase Database
+
+
+## Funzionamento dell'app
+
+![funz](https://user-images.githubusercontent.com/91618180/170721797-4bfaf18a-717a-43e5-9d2c-40573892cc2f.png)
+
