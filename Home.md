@@ -72,6 +72,24 @@ Per esempio nel progetto SpeedyChat nei file Gradle sono stati inseriti le segue
 
 ## Firebase Database
 
+Firebase è una piattaforma open-source acquistata da Google nel 2014 per facilitare la realizzazione di WebApp e MobileApp; fornisce infatti una serie di strumenti/servizi per implementare funzione che altrimenti richiederebbero un lungo lavoro di scrittura e progettazione. Alcuni di questi servizi offerti sono:
+* Cloud Firestore
+* Cloud Messaging
+* Machine Learnig
+* Analytics
+* Monetizzazione
+* Authentication
+
+Per la realizzazione di SpeedyChat, per esempio, è stato usato il servizio CloudFirestore e CloudMessaging, rispettivamente per salvare dati degli utenti loggati e per iscrivere ogni utente al servizio di messaggistica.
+
+CloudFirestore si tratta di un database scalabile che permette di inserire e richiedere dati senza effettuare alcuna query tradizionale. Di fatto è un NoSQL database e si basa su processi che funzionano in background e offrono un servizio continuo.
+
+Con il cloud messaging, invece, è possibile creare una linea di comunicazione tra chi ha i dispositivi connessi al servizio e chi li fornisce. L’amministratore può infatti decidere di inviare messaggi a tutti i device, a gruppi di device o a uno singolo; ha quindi una duplice funzione di analisi e iscrizione al servizio
+
+> La gestione dei vari dati, analisi ed eventuali reports è possibile tramite una semplice console che viene messa a disposizione dell'amministratore
+
+![image](https://user-images.githubusercontent.com/91618180/170778803-f4ab7b5d-a5f4-4fde-92d0-bbf81cde6138.png)
+
 
 ## Funzionamento dell'app
 
