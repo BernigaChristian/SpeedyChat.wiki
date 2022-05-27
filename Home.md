@@ -90,10 +90,10 @@ Con il cloud messaging, invece, è possibile creare una linea di comunicazione t
 ![aaaa](https://user-images.githubusercontent.com/91618180/170780743-5cb99589-d195-4662-843e-3cb231c0fd7a.png)
 
 
-## Funzionamento dell'app
+## Interazioni tra Activities
 
 
-![funz](https://user-images.githubusercontent.com/91618180/170760008-1528bafb-0620-4803-91a6-72c8e43ee40f.png)
+![saxsx](https://user-images.githubusercontent.com/91618180/170788484-86b7c24d-b9fd-4496-8799-5f90d22d0358.png)
 
 ## DOWNLOAD DELL'APP
 ![CDCSDC](https://user-images.githubusercontent.com/91618180/170784600-02a77eca-d9d7-43b4-b13a-2292fb14c066.png)
