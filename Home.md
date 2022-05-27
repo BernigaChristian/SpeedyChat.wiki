@@ -1,5 +1,5 @@
 Benvenuto nella wiki di 
-# SpeedyChat
+# SpeedyChat 💬
 
 Il progetto è composto da 4 sezioni principali, che rappresentano elementi essenziali per la realizzazione di un App in un contesto Android:
 1. AndroidManifest
@@ -21,3 +21,9 @@ Non da ultimo, vengono riportati anche i permessi di cui l'App ha bisogno per po
 [vai a "Activities" nella repository](https://github.com/BernigaChristian/SpeedyChat/tree/master/app/src/main/java/com/example/speedychat/activities)
 
 **Linguaggio utilizzato: Java**
+
+Le Activities in Android, come suggerisce il nome stesso, rappresentano delle "attività"; a livello pratico si può trovare una relazione 1:1 tra singola Activity e una Finestra dell'applicazione; infatti, se strutturata in maniera corretta e ragionata, **ogni Activity dovrebbe avere un singolo compito** (un po' come le funzioni per linguaggi come Java, C, C++ ...).
+
+Ogni Activity, durante il funzionamento dell'applicazione, passa attraverso diversi stati (il più iconico è il passaggio da "Activity Launched" a "Activity Running" in seguito all'invocazione del metodo onCreate()) che costituiscono il suo _life cycle_.
+
+Per l'implementazione delle Activities possono essere usati diversi linguaggi di programmazione, ma solitamente si predilige Kotlin o Java (Kotline, come Java, consente l' OOP ed ha come punti forti il fatto di essere il linguaggio ufficiale Android e la maggiore semplicità nell'imparare la sintassi del linguaggio).
