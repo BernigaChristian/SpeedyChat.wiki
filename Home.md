@@ -54,3 +54,15 @@ I Layouts sono strettamente legati al concetto di Activity appena spiegato, e ha
 Il linguaggio usato per la realizzazione dei Layouts è principalmente XML, ossia un linguaggio di MarkUp, che ha molte caratteristiche simili a HTML (come ad esempio l'entità TAG e gli attributi), grazie alla quale possono essere inseriti _widgets_ oppure _LayoutManagers_ per creare un'applicazione gradevole esteticamente.
 
 Inoltre, al giorno d'oggi, grazie allo sviluppo degli IDE e di software di terze parti, è possibile rendere il processo di creazione della UI molto più semplice: per esempio esistono webApplication come Figma che permettono di realizzare il design della app trascinando elementi grafici, per poi esportare il progetto convertito in XML; oppure lo stesso AndroidStudio (IDE che ho usato per lo sviluppo dell'App) ha questo tool, che però ho preferito non utilizzare perchè mi incuriosiva capire, a livello di codice, la struttura della UI e il funzionamento di widget e layoutManager.
+
+## File Gradle
+
+I file Gradle, che non sono stati riportati nella repository in quanto vengono usati solo in fase di compilazione, sono per certi versi simili al Manifest (_**N.B Ciò non significa che hanno lo stesso compito o contenuto**_); costituiscono un tool per l'automazione della compilazione del codice sorgente sfruttando la JVM (Java Virtual Machine).
+
+In un progetto Android i file Gradle sono 2 distinti, i quali contengono una serie di informazioni legate alla configurazione dell'applicazione, come per esempio i servizi implementati nel progetto, le dipendenze, l'SDK per la compilazione ecc.
+Per esempio nel progetto SpeedyChat nei file Gradle sono stati inseriti le seguenti dipendenze/servizi:
+
+* servizio Firebase
+* tool per ottimizzare le dimensione di testi e elementi grafici in base al device
+
+## Firebase Database
