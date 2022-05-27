@@ -96,4 +96,6 @@ Con il cloud messaging, invece, è possibile creare una linea di comunicazione t
 
 ![funz](https://user-images.githubusercontent.com/91618180/170760008-1528bafb-0620-4803-91a6-72c8e43ee40f.png)
 
+## SCARICA L'APP E PROVA
+![qrcode_21534810_](https://user-images.githubusercontent.com/91618180/170783368-9f7f33af-bc61-4cc8-9972-959df8958a74.png)
 
