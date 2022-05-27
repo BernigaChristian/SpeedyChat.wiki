@@ -88,8 +88,7 @@ Con il cloud messaging, invece, è possibile creare una linea di comunicazione t
 
 > La gestione dei vari dati, analisi ed eventuali reports è possibile tramite una semplice console che viene messa a disposizione dell'amministratore
 
-
-![image](https://user-images.githubusercontent.com/91618180/170778803-f4ab7b5d-a5f4-4fde-92d0-bbf81cde6138.png)
+![aaaa](https://user-images.githubusercontent.com/91618180/170780743-5cb99589-d195-4662-843e-3cb231c0fd7a.png)
 
 
 ## Funzionamento dell'app
