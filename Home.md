@@ -54,7 +54,7 @@ UI Design delle Activities:
 I Layouts sono strettamente legati al concetto di Activity appena spiegato, e hanno lo scopo di creare la UI (User Interface), ossia l'interfaccia grafica, quindi sostanzialmente rappresenta quell'elemento con cui l'utente si troverà a dover interagire. Di conseguenza un _tip_ da ricordare è:
 > Più la UI è semplice, pulita e intuitiva, più la UX sarà piacevole
 
-Il linguaggio usato per la realizzazione dei Layouts è principalmente XML, ossia un linguaggio di MarkUp, che ha molte caratteristiche simili a HTML (come ad esempio l'entità TAG e gli attributi), grazie alla quale possono essere inseriti _widgets_ oppure _LayoutManagers_ per creare un'applicazione gradevole esteticamente.
+Il linguaggio usato per la realizzazione dei Layouts è principalmente XML, ossia un linguaggio di MarkUp, che ha molte caratteristiche simili a HTML (come ad esempio l'entità TAG e gli attributi), grazie alla quale possono essere inseriti _widgets_ oppure _LayoutManagers_ per creare un'applicazione gradevole.
 
 Inoltre, al giorno d'oggi, grazie allo sviluppo degli IDE e di software di terze parti, è possibile rendere il processo di creazione della UI molto più semplice: per esempio esistono webApplication come Figma che permettono di realizzare il design della app trascinando elementi grafici, per poi esportare il progetto convertito in XML; oppure lo stesso AndroidStudio (IDE che ho usato per lo sviluppo dell'App) ha questo tool, che però ho preferito non utilizzare perchè mi incuriosiva capire, a livello di codice, la struttura della UI e il funzionamento di widget e layoutManager.
 
