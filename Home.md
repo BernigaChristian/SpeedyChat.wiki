@@ -1,5 +1,7 @@
 Benvenuto nella wiki di 
 # SpeedyChat 💬
+![sign_in_logo2](https://user-images.githubusercontent.com/91618180/170785075-b87059ff-97bd-45dc-84fc-6ec7edb1fe4a.png)
+
 
 ### Breve presentazione sui fondamentali dell'AppDevelopment e concept SpeedyChat
 
