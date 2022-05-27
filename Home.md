@@ -1,6 +1,9 @@
 Benvenuto nella wiki di 
 # SpeedyChat 💬
 
+### Breve presentazione sui fondamentali dell'AppDevelopment e concept SpeedyChat
+
+
 Il progetto è composto da 5 elementi principali,  alcuni dei quali risultano essenziali per la realizzazione di un App in un contesto Android:
 1. AndroidManifest
 2. Activities
