@@ -43,7 +43,8 @@ In SpeedyChat ho realizzato 6 Activities diverse, di cui lascio la loro Task:
 
 ***
 UI Design delle Activities:
-![hh](https://user-images.githubusercontent.com/91618180/170774644-bb9f5164-c52f-40b2-8c4c-bc8f1d44d587.JPG)
+![2225](https://user-images.githubusercontent.com/91618180/170778349-7ae0c3af-cfbd-4e8a-89ba-032361e22a30.png)
+
 
 
 ## Layouts
